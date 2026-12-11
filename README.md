@@ -101,6 +101,7 @@
 | [0821-shortest-distance-to-a-character](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/0821-shortest-distance-to-a-character) |
 | [0876-middle-of-the-linked-list](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/0876-middle-of-the-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -123,6 +124,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
