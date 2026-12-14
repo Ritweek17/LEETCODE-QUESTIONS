@@ -32,6 +32,7 @@
 | [1929-concatenation-of-array](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/1929-concatenation-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/2295-replace-elements-in-an-array) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -221,6 +222,7 @@
 | ------- |
 | [1260-shift-2d-grid](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/1260-shift-2d-grid) |
 | [1672-richest-customer-wealth](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/1672-richest-customer-wealth) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Simulation
 |  |
@@ -274,6 +276,7 @@
 | [0413-arithmetic-slices](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/0413-arithmetic-slices) |
 | [0509-fibonacci-number](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/0877-stone-game) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
 ## Game Theory
