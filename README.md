@@ -42,6 +42,7 @@
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/3471-find-the-largest-almost-missing-integer) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -280,6 +281,7 @@
 | [0877-stone-game](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/0877-stone-game) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
 ## Game Theory
@@ -310,6 +312,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3904-smallest-stable-index-ii](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/3904-smallest-stable-index-ii) |
 ## Tree
 |  |
@@ -339,4 +342,8 @@
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ritweek17/LEETCODE-QUESTIONS/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
